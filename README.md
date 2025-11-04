@@ -32,7 +32,7 @@ The goal was to analyze data from **existing online courses** to understand what
 * Top instructors consistently hold perfect (5.0) ratings, reinforcing that instructor quality drives engagement.
 ## 📸 Dashboard Preview
 
-![Dashboard Screenshot](img/dashboard-preview.png)
+![Dashboard Screenshot](img/dashboard_preview.png)
 
 
 ## 📂 Dataset
@@ -61,4 +61,5 @@ The dataset was collected from publicly available EdTech course data and contain
 This analysis helps an EdTech company understand what drives course sales and how to position new launches for maximum reach and revenue. The insights can guide marketing focus, category suggestion, and content strategy.
 
 ---
+
 
