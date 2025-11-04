@@ -37,7 +37,7 @@ The goal was to analyze data from **existing online courses** to understand what
 
 ## 📂 Dataset
 
-The dataset was collected from publicly available EdTech course data and contains:
+The dataset was taken from [here](https://www.kaggle.com/datasets/khaledatef1/online-courses) and contains:
 
 | Column      | Description                 |
 | ----------- | --------------------------- |
@@ -61,5 +61,6 @@ The dataset was collected from publicly available EdTech course data and contain
 This analysis helps an EdTech company understand what drives course sales and how to position new launches for maximum reach and revenue. The insights can guide marketing focus, category suggestion, and content strategy.
 
 ---
+
 
 
